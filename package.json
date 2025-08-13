@@ -1,0 +1,16 @@
+{
+  "name": "cn.com.zerogame.unitypackages.effects",
+  "displayName": "ZGUP Effects",
+  "version": "2.2.52",
+  "unity": "2022.2",
+  "unityRelease": "0f1",
+  "dependencies": {
+    "cn.com.zerogame.unitypackages": "2.2.1",
+    "cn.com.zerogame.unitypackages.attributes": "2.2.1"
+  },
+  "description": "Zero Game Unity Package Effects",
+  "keywords": [
+    "zg",
+    "effects"
+  ]
+}

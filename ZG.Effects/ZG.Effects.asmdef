@@ -1,0 +1,17 @@
+{
+    "name": "ZG.Effects",
+    "rootNamespace": "",
+    "references": [
+        "GUID:beff58cf91ef5dc4f8939ec84aca2109",
+        "GUID:2c1228e76f4116f4ebe21c6ae96fe339"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
